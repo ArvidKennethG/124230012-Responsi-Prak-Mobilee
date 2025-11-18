@@ -29,10 +29,10 @@ class _LoginPageState extends State<LoginPage> {
             child: Column(
               children: [
                 
-                Text(
+                const Text(
                   "E-commerce App",
                   style: TextStyle(
-                    color: Colors.deepOrangeAccent,
+                    color: Color.fromARGB(255, 255, 255, 255),
                     fontSize: 34,
                     fontWeight: FontWeight.bold,
                   ),
@@ -130,8 +130,8 @@ class _LoginPageState extends State<LoginPage> {
                                   }
                                 },
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: Colors.deepOrangeAccent,
-                            foregroundColor: Colors.black,
+                            backgroundColor: const Color.fromARGB(255, 240, 214, 206),
+                            foregroundColor: const Color.fromARGB(255, 3, 3, 3),
                             padding: const EdgeInsets.symmetric(vertical: 14),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(12),
@@ -159,10 +159,10 @@ class _LoginPageState extends State<LoginPage> {
                           MaterialPageRoute(
                               builder: (_) => const RegisterPage()),
                         ),
-                        child: Text(
+                        child: const Text(
                           "Create an account",
                           style: TextStyle(
-                            color: Colors.deepOrangeAccent,
+                            color: Color.fromARGB(255, 255, 254, 254),
                             fontSize: 16,
                             fontWeight: FontWeight.w500,
                           ),

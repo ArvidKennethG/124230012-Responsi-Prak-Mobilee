@@ -31,10 +31,10 @@ class _RegisterPageState extends State<RegisterPage> {
             padding: const EdgeInsets.all(22),
             child: Column(
               children: [
-                Text(
+                const Text(
                   "Register Account",
                   style: TextStyle(
-                    color: Colors.deepOrangeAccent,
+                    color: Color.fromARGB(255, 255, 255, 255),
                     fontSize: 30,
                     fontWeight: FontWeight.bold,
                   ),
@@ -144,7 +144,7 @@ class _RegisterPageState extends State<RegisterPage> {
                                   }
                                 },
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: Colors.deepOrangeAccent,
+                            backgroundColor: const Color.fromARGB(255, 255, 255, 255),
                             foregroundColor: Colors.black,
                             padding: const EdgeInsets.symmetric(vertical: 14),
                             shape: RoundedRectangleBorder(
